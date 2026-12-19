@@ -2,7 +2,7 @@
 // Put this file in the SAME folder as index.html (the cozy-blocks-offline.html
 // file renamed to index.html). It precaches the game so it opens offline.
 
-const CACHE = 'cozy-blocks-v1';
+const CACHE = 'cozy-blocks-v2';
 const PRECACHE = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', (event) => {
